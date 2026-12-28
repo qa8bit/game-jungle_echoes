@@ -101,8 +101,7 @@ jungle-echoes/
 
 ## 制作
 
--DeepSeek
--qa8bit
+`DeepSeek` `qa8bit`
 
 
 
